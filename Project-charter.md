@@ -40,7 +40,7 @@ I vincoli del progetto riguardano la fase di progettazione dove è necessaria un
 # **TEMPISTICHA PRELIMINARE**
 Il progetto inizia il 12 aprile 2021 e deve concludersi entro 2 mesi.
 
-# **PRINCIPALI RISOSRSE E LIMITI DI COSTO**
+# **PRINCIPALI RISORSE E LIMITI DI COSTO**
 Le risorse materiali impegnate riguardano le postazioni di lavoro dei programmatori, la disponibilità di una rete LAN per lo sviluppo.
 I tecnici impiegati sono interni all’azienda, i cui costi sono ben definiti, dai 20 ai 30 euro/h.
 Il progetto dovrà riportare un margine economico pari ad almeno il 30% del ricavo complessivo e fornire profitto dopo
