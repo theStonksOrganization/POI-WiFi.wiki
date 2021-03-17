@@ -58,6 +58,6 @@ Project Manager del progetto sarà l’ing. Mario Rossi
 Il Team di progetto sarà costituito da altre 2 persone, Ivan Arienti e Cristian D'Arrigo
 
 # **AUTORIZZAZIONE**
-**Approvato da:** Dott.   Data
+**Approvato da:** Dott. Stefano Pardini  Data 
 
 
