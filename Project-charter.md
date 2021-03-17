@@ -16,11 +16,13 @@ Con la realizzazione di un’infrastruttura tecnologica sarà possibile offrire 
 multimediali che permettono una migliore conoscenza e scoperta delle opere della città.
 
 # **DELIVERABLE**
-**Project Management**: pianificazione
+**Project Management**: pianificazione e progettazione
 
 **Progettazione**: analisi e specifiche
 
-**Progettazione**: programmazione sito web
+**Progettazione**: interfaccia utente
+
+**Progettazione**: creazione sito web e login
 
 **Esecuzione**: applicazione web 
 
