@@ -53,7 +53,7 @@ circa 6 mesi.
 Business plan aziendale per il progetto.
 
 # **STRUTTURA ORGANIZZATIVA**
-Project Manager del progetto sarà l’ing. Mario Rossi
+Project Manager del progetto sarà l’ing. Diego Namkhai
 
 Il Team di progetto sarà costituito da altre 2 persone, Ivan Arienti e Cristian D'Arrigo
 
