@@ -49,7 +49,7 @@ Il progetto inizia il 12 aprile 2021 e deve concludersi entro 2 mesi.
 # **PRINCIPALI RISORSE E LIMITI DI COSTO**
 Le risorse materiali impegnate riguardano le postazioni di lavoro dei programmatori, la disponibilità di una rete LAN per lo sviluppo.
 I tecnici impiegati sono interni all’azienda, i cui costi sono ben definiti, dai 20 ai 30 euro/h.
-I tecnici adibiti alla realizzazione dell'infrastruttura di rete, esterni all'azienda, usufruiranno di risorse fornite dalla loro attività pertanto non sarà necessario pagare il cablaggio e i dispositivi. Invece i tecnici verranno pagati 5000 euro a lavoro finito e richiedono il 5% del ricavato mensile.
+I tecnici adibiti alla realizzazione dell'infrastruttura di rete, esterni all'azienda, usufruiranno di risorse fornite dalla loro attività pertanto non sarà necessario pagare il cablaggio e i dispositivi. Invece i tecnici verranno pagati 5000 euro a lavoro finito e nel contratto richiedono il 5% del ricavato mensile.
 Il progetto dovrà riportare un margine economico pari ad almeno il 30% del ricavo complessivo e fornire profitto dopo
 circa 6 mesi.
 
