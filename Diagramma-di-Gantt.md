@@ -1,3 +1,3 @@
 # Diagramma di Gantt
 
-![WBS]()
+![Gantt](https://github.com/theStonksOrganization/POI-WiFi/blob/main/Diagramma%20di%20Gantt.jpg)
