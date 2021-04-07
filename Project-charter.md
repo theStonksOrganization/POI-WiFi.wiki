@@ -3,7 +3,7 @@
 
 **Codice progetto**: _P001_
 
-**Data**: _12 aprile 2021_
+**Data**: _1 aprile 2021_
 
 **Revisione**: _0_
 
@@ -44,7 +44,7 @@ Le risorse necessarie esterne all’azienda sono:
 I vincoli del progetto riguardano la fase di progettazione dove è necessaria una lista dei luoghi di interesse proveniente da un ente esterno e la fase si test che dovrà essere eseguita esternamente all’azienda.
 
 # **TEMPISTICA PRELIMINARE**
-Il progetto inizia il 12 aprile 2021 e deve concludersi entro 2 mesi.
+Il progetto inizia il 1 aprile 2021 e deve concludersi entro 2 mesi.
 
 # **PRINCIPALI RISORSE E LIMITI DI COSTO**
 Le risorse materiali impegnate riguardano le postazioni di lavoro dei programmatori, la disponibilità di una rete LAN per lo sviluppo.
