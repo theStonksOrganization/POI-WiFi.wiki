@@ -46,11 +46,11 @@
 ***
 ## Implementazione e Configurazione struttura di rete
 >Risorse umane q=64h,pu=20 --> tot=1280
-<br>
+
 >Materiali q=2 switch,pu=300 --> tot=600
-<br>
+
 >Materiali q=10 access point,pu=275 --> tot=2750
-<br>
+
 >Materiali q=3 ripetitori,pu=200 --> tot=600
 
 #### Totale 5230
