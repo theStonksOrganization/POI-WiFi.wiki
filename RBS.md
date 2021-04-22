@@ -1,4 +1,3 @@
-# RBS
 ***
 **Progetto**: _App multimediale_ 
 
